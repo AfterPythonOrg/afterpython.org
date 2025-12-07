@@ -1,38 +1,13 @@
-# sv
+# afterpython.org
 
-Everything you need to build a Svelte project, powered by [`sv`](https://github.com/sveltejs/cli).
+The official website for [afterpython](https://github.com/AfterPythonOrg/afterpython) – CLI tool for generating beautiful project websites for Python packages.
 
-## Creating a project
+## Showcase Your Project
 
-If you're seeing this, you've probably already done this step. Congrats!
+Built something with `afterpython`? Add it to our showcases!
 
-```sh
-# create a new project in the current directory
-npx sv create
+1. Add your project thumbnail to `/static/`
+2. Edit `/src/routes/+page.svelte` and add your project to the `showcases` array
+3. Submit a PR
 
-# create a new project in my-app
-npx sv create my-app
-```
-
-## Developing
-
-Once you've created a project and installed dependencies with `npm install` (or `pnpm install` or `yarn`), start a development server:
-
-```sh
-npm run dev
-
-# or start the server and open the app in a new browser tab
-npm run dev -- --open
-```
-
-## Building
-
-To create a production version of your app:
-
-```sh
-npm run build
-```
-
-You can preview the production build with `npm run preview`.
-
-> To deploy your app, you may need to install an [adapter](https://svelte.dev/docs/kit/adapters) for your target environment.
+We'll review and merge it!
