@@ -1,26 +1,11 @@
 <script lang="ts">
 	import GridItem from '$components/GridItem.svelte';
+	import { showcases } from '$lib/showcases';
 
 	// Hero content
 	const githubUrl = 'https://github.com/AfterPythonOrg';
 	const slogan = 'Beautiful project websites for Python packages';
 	const tagline = 'Ship your Python projects with beautiful websites featuring documentation, blogs, and more—powered by Svelte and MyST Markdown.';
-
-	interface Showcase {
-		thumbnail: string;
-		repoName: string;
-		repoUrl: string;
-		description: string;
-	}
-
-	const showcases: Showcase[] = [
-		{
-			thumbnail: '/afterpython-thumbnail.png',
-			repoName: 'afterpython (CLI tool)',
-			repoUrl: 'https://afterpython.afterpython.org',
-			description: 'CLI tool to streamline Python package maintenance and generate a dedicated project website'
-		}
-	];
 </script>
 
 <!-- Hero Section -->
