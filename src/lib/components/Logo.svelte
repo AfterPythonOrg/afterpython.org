@@ -35,11 +35,11 @@
 
 		// Try formats in priority order: svg -> png -> jpg -> jpeg
 		if (currentSrc.endsWith('/logo.svg')) {
-			img.src = asset('/logo.png');
+			img.src = currentSrc.replace('/logo.svg', '/logo.png');
 		} else if (currentSrc.endsWith('/logo.png')) {
-			img.src = asset('/logo.jpg');
+			img.src = currentSrc.replace('/logo.png', '/logo.jpg');
 		} else if (currentSrc.endsWith('/logo.jpg')) {
-			img.src = asset('/logo.jpeg');
+			img.src = currentSrc.replace('/logo.jpg', '/logo.jpeg');
 		} else {
 			// All formats failed, hide the logo
 			hasLogo = false;
@@ -50,7 +50,7 @@
 {#if hasLogo}
 	<a href={resolve('/')} class="flex items-center gap-3 {className}">
 		<img
-			src={asset('/logo.svg')}
+			src={asset('logo.svg')}
 			alt="Logo"
 			class="{sizeClasses[size]} w-auto"
 			onerror={handleImageError}

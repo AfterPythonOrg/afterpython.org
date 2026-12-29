@@ -1,8 +1,8 @@
 <script lang="ts">
 	import '../app.css';
 	import type { LayoutProps } from './$types';
-	import ThemeToggle from '$components/ThemeToggle.svelte';
-	import Logo from '$components/Logo.svelte';
+	import ThemeToggle from '#lib/components/ThemeToggle.svelte';
+	import Logo from '#lib/components/Logo.svelte';
 
 	let { children }: LayoutProps = $props();
 

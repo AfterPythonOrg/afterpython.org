@@ -1,6 +1,6 @@
 <script lang="ts">
-	import GridItem from '$components/GridItem.svelte';
-	import { showcases } from '$lib/showcases';
+	import GridItem from '#lib/components/GridItem.svelte';
+	import { showcases } from '#lib/showcases.ts';
 
 	// Hero content
 	const githubUrl = 'https://github.com/AfterPythonOrg';
